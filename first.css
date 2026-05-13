@@ -1,0 +1,60 @@
+body {
+    background-color: #548687;
+    text-align: center;
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:1.5vmin;
+
+}
+
+.box{
+    height: 15vmin;
+    width: 15vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgb(0, 0, 0,0.2);
+    font-size: 6vmin;
+    color: brown;
+    background-color: chocolate;
+}
+
+#Reset{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: black;
+    color: bisque;
+    border-radius: 1rem;
+    border: none;
+}
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: black;
+    color: bisque;
+    border-radius: 1rem;
+    border: none;
+}
+
+#msg{
+    color: bisque;
+    font-size: 9vmin;
+}
+
+.hide{
+    display: none ;
+}
